@@ -1,0 +1,23 @@
+# 100 svenska ord med exakt fem bokstäver.
+wordle_words = [
+    "glass", "glans", "päron", "bjuda", "kedja",
+    "hamna", "arena", "krans", "bräda", "linje",
+    "kvast", "blick", "humla", "hylla", "kudde",
+    "gripa", "gräva", "rymma", "laser", "fläkt",
+    "fasad", "drake", "femma", "tåget", "läger",
+    "gädda", "matta", "elfte", "orkan", "ficka",
+    "binda", "gruva", "jacka", "karta", "källa",
+    "glöda", "äpple", "havre", "musik", "brasa",
+    "flyga", "driva", "fälla", "färga", "dator",
+    "klaga", "jubel", "jolle", "basta", "fiska",
+    "öppen", "groda", "atlas", "harpa", "böter",
+    "fråga", "isbit", "knyta", "drama", "kanel",
+    "dunge", "banan", "bandy", "klura", "mango",
+    "dikta", "lista", "glida", "pasta", "dofta",
+    "april", "svamp", "hälsa", "skola", "hetta",
+    "panna", "dvärg", "krypa", "motor", "limpa",
+    "kasta", "falla", "enhet", "paket", "ångra",
+    "balja", "hjort", "lampa", "blixt", "kofta",
+    "organ", "brunn", "dansa", "exakt", "feber",
+    "fluga", "solig", "bagge", "bryta", "löfte",
+]
